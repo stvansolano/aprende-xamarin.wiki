@@ -18,19 +18,22 @@ Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer &
 - Email: stvansolano@outlook.com 
 - Blog: http://stvansolano.github.io/blog
 
-# Sesiones
+# Sesiones (sesiones)
 Explorando el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
-*Branches*: 
 ## Sesion 1 
   [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/blob/sesion1/)
-## Sesion
+
+## Sesion 2
   [Link a Sesion 2](https://github.com/stvansolano/aprende-xamarin/blob/sesion2/)
-##  Sesion
+
+## Sesion 3
   [Link a Sesion 3](https://github.com/stvansolano/aprende-xamarin/blob/sesion3/)
-## Sesion
+
+## Sesion 4
   [Link a Sesion 4](https://github.com/stvansolano/aprende-xamarin/blob/sesion4/)
-## Sesion
+
+## Sesion 5
   [Link a Sesion 5](https://github.com/stvansolano/aprende-xamarin/blob/sesion5/)
 
 # Work-in-Progress
