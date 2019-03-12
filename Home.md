@@ -1,17 +1,13 @@
 # Aprende Xamarin desde cero!
-
-# Tabla de Contenidos
-
-- [Introducción](#introducción)
-- [Sobre mí](#sobre-mí)
-- [Sesiones](#sesiones)
-
-# Introducción
 He creado este repositorio para que otros puedan aprender C# con Xamarin desde 0.
 
 El contenido de repositorio sigue enfoques prácticos y auto-guiados por lo que no requiere mucha guia de mi lado o que haya que esperar a que empiece la proxima ronda del curso. Puedes tomarlo hoy mismo y empezar a aprender. Algunos contenidos iran variando y mejorando con el tiempo a medida que iré sumando mas contenido.
 
-Cada sesión está organizada en su respectivo **branch** de GitHub.
+Contenidos:
+
+- [Introducción](#introducción)
+- [Sobre mí](#sobre-mí)
+- [Sesiones](#sesiones)
 
 # Sobre mí
 Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer & Speaker
@@ -19,7 +15,9 @@ Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer &
 - Blog: http://stvansolano.github.io/blog
 
 # Sesiones (sesiones)
-Explorando el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
+Cada sesión está organizada en su respectivo **branch** de GitHub.
+
+Explorar el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
 ## Sesion 1 
   [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/blob/sesion1/)
