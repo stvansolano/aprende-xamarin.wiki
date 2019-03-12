@@ -20,7 +20,7 @@ Cada sesión está organizada en su respectivo **branch** de GitHub.
 Explorar el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
 ## Sesion 1 
-  [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/blob/sesion1/)
+  [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/tree/sesion1/)
 
 ## Sesion 2
   [Link a Sesion 2](https://github.com/stvansolano/aprende-xamarin/tree/sesion2/)
