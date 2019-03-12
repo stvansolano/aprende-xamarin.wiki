@@ -1,4 +1,4 @@
-Aca estaré actualizando los contenidos del repositorio continuamente.
+# Aprende Xamarin desde cero!
 
 # Tabla de Contenidos
 
@@ -24,4 +24,4 @@ Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer &
 - [Sesion 5](https://github.com/stvansolano/aprende-xamarin/blob/sesion5/)
 
 # Work-in-Progress
-Acá estaré documentando sobre pendientes, roadmap y progreso del repositorio.
+Aca estaré actualizando los contenidos del repositorio continuamente, documentando sobre pendientes, roadmap y progreso del repositorio.
