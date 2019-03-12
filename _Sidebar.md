@@ -1,7 +1,7 @@
 * [Home](./)
 * [Introducción](./Home#introduccción)
 * [Sobre mí](./Home#sobre-mí)
-* [Sesiones - Branches](./Home#sesiones)
+* [Sesiones - Branches](./Home#sesiones-branches)
     - [Sesión 1](./Home#sesion-1)
     - [Sesión 2](./Home#sesion-2)
     - [Sesión 3](./Home#sesion-3)
