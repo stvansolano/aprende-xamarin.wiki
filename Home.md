@@ -22,11 +22,11 @@ Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer &
 Explorando el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
 *Branches*: 
-- [Sesion 1](https://github.com/stvansolano/aprende-xamarin/blob/sesion1/)
-- [Sesion 2](https://github.com/stvansolano/aprende-xamarin/blob/sesion2/)
-- [Sesion 3](https://github.com/stvansolano/aprende-xamarin/blob/sesion3/)
-- [Sesion 4](https://github.com/stvansolano/aprende-xamarin/blob/sesion4/)
-- [Sesion 5](https://github.com/stvansolano/aprende-xamarin/blob/sesion5/)
+## [Sesion 1](https://github.com/stvansolano/aprende-xamarin/blob/sesion1/)
+## [Sesion 2](https://github.com/stvansolano/aprende-xamarin/blob/sesion2/)
+## [Sesion 3](https://github.com/stvansolano/aprende-xamarin/blob/sesion3/)
+## [Sesion 4](https://github.com/stvansolano/aprende-xamarin/blob/sesion4/)
+## [Sesion 5](https://github.com/stvansolano/aprende-xamarin/blob/sesion5/)
 
 # Work-in-Progress
 Aca estaré actualizando los contenidos del repositorio continuamente, documentando sobre pendientes, roadmap y progreso del repositorio.
