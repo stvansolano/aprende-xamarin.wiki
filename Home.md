@@ -14,7 +14,7 @@ Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer &
 - Email: stvansolano@outlook.com 
 - Blog: http://stvansolano.github.io/blog
 
-# Sesiones (sesiones)
+# Sesiones (branches)
 Cada sesión está organizada en su respectivo **branch** de GitHub.
 
 Explorar el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
