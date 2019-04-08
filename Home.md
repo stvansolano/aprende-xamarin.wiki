@@ -9,30 +9,33 @@ Contenidos:
 - [Sobre mí](#sobre-mí)
 - [Sesiones](#sesiones)
 
-# Sobre mí
+## Sobre mí
 Esteban Solano @stvansolano - Microsoft MVP, Senior Software Engineer, Trainer & Speaker
 - Email: stvansolano@outlook.com 
 - Blog: http://stvansolano.github.io/blog
 
-# Sesiones (branches)
+## Sesiones (branches)
 Cada sesión está organizada en su respectivo **branch** de GitHub.
 
 Explorar el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
-## Sesion 1 
+### Sesion 1 
   [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/tree/sesion1/)
 
-## Sesion 2
+### Sesion 2
   [Link a Sesion 2](https://github.com/stvansolano/aprende-xamarin/tree/sesion2/)
 
-## Sesion 3
+### Sesion 3
   [Link a Sesion 3](https://github.com/stvansolano/aprende-xamarin/tree/sesion3/)
 
-## Sesion 4
+### Sesion 4
   [Link a Sesion 4](https://github.com/stvansolano/aprende-xamarin/tree/sesion4/)
 
-## Sesion 5
+### Sesion 5
   [Link a Sesion 5](https://github.com/stvansolano/aprende-xamarin/tree/sesion5/)
+
+## Videos
+He recopilado algunos videos complementarios a las sesiones, los cuales se encuentran disponibles en [este link](https://www.youtube.com/playlist?list=PLqXPkvCtnseFdiqA9SIXcp4F9-UH1S3f4).
 
 # Work-in-Progress
 Aca estaré actualizando los contenidos del repositorio continuamente, documentando sobre pendientes, roadmap y progreso del repositorio.
