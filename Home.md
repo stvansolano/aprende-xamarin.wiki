@@ -19,20 +19,23 @@ Cada sesión está organizada en su respectivo **branch** de GitHub.
 
 Explorar el repositorio (recomendado: abrir 1 pestaña a la vez, 1 branch por sesión)
 
-### Sesion 1 
+### Sesion 1 - Sintaxis y variables
   [Link a Sesion 1](https://github.com/stvansolano/aprende-xamarin/tree/sesion1/)
 
-### Sesion 2
+### Sesion 2 - Booleanos, enums y condicionales
   [Link a Sesion 2](https://github.com/stvansolano/aprende-xamarin/tree/sesion2/)
 
-### Sesion 3
+### Sesion 3 - Creacion de apps en Xamarin para iOS y Android (Xamarin.Forms)
   [Link a Sesion 3](https://github.com/stvansolano/aprende-xamarin/tree/sesion3/)
 
-### Sesion 4
+### Sesion 4 - Ciclo de vida de la app en Xamarin.Forms
   [Link a Sesion 4](https://github.com/stvansolano/aprende-xamarin/tree/sesion4/)
 
-### Sesion 5
+### Sesion 5 - Uso de Controles y creacion de pantallas (ContentPage)
   [Link a Sesion 5](https://github.com/stvansolano/aprende-xamarin/tree/sesion5/)
+
+### Sesion 6 - Entendiendo HTTP con C# y .NET
+  [Link a Sesion 6](https://github.com/stvansolano/aprende-xamarin/tree/sesion6/)
 
 ## Videos
 He recopilado algunos videos complementarios a las sesiones, los cuales se encuentran disponibles en [este link](https://www.youtube.com/playlist?list=PLqXPkvCtnseFdiqA9SIXcp4F9-UH1S3f4).
